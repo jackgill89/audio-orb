@@ -1,0 +1,20 @@
+{
+  "name": "audio-orb",
+  "version": "1.0.0",
+  "description": "A three.js audio visualiser orb, as a web demo and a Chrome extension that replaces YouTube's video with it.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test",
+    "icons": "node scripts/make-icons.mjs",
+    "dev": "node build.mjs && npx --yes serve dist/demo"
+  },
+  "license": "MIT",
+  "author": "Jack Gill",
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

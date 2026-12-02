@@ -1,0 +1,32 @@
+/* The video keeps playing (so audio and playback state are untouched), it's just invisible. */
+.audio-orb-hidden {
+  opacity: 0 !important;
+}
+
+.audio-orb-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  /* Let clicks fall through to the player, so click-to-pause still works. */
+  pointer-events: none;
+}
+
+.audio-orb-btn {
+  opacity: 0.75;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+}
+.audio-orb-btn:hover,
+.audio-orb-btn[aria-pressed="true"] {
+  opacity: 1;
+}
+.audio-orb-btn svg {
+  width: 26px;
+  height: 26px;
+}
+.audio-orb-btn[aria-pressed="true"] svg circle.core {
+  fill: #5be3f5;
+}

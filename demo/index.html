@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audio Orb</title>
+  <meta name="description" content="A three.js audio visualiser. Drop in a track, use your mic, or play the built-in beat.">
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <canvas id="orb" aria-label="Audio visualiser"></canvas>
+
+  <div class="panel">
+    <h1>Audio Orb</h1>
+    <div class="buttons">
+      <button id="synth">Play demo beat</button>
+      <button id="mic">Use microphone</button>
+      <label class="file">Choose audio file<input id="file" type="file" accept="audio/*"></label>
+      <button id="stop" hidden>Stop</button>
+    </div>
+    <audio id="player" controls hidden></audio>
+    <p id="status" role="status" aria-live="polite">Pick a source to start. Audio never leaves your device.</p>
+  </div>
+
+  <script type="module" src="demo.js"></script>
+</body>
+</html>
